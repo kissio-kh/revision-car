@@ -2,7 +2,7 @@ name: Deploy dist to GitHub Pages
 
 on:
   push:
-    branches: ["main"]
+    branches: ["principal"]
 
 permissions:
   contents: read
